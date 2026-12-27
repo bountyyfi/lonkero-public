@@ -131,4 +131,6 @@ To those who reported a bug, offered an idea, shared the project, or ran it late
 
 <a href="https://login.bountyy.fi/"><img src="assets/footer.svg" alt="Continue the story. Sign in to Lonkero at login.bountyy.fi" width="100%"></a>
 
+<sub>Lonkero by <a href="https://www.bountyy.fi">Bountyy Oy</a></sub>
+
 </div>
