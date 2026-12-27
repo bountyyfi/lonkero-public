@@ -55,14 +55,10 @@ To everyone who used Lonkero Rust: thank you.
 
 To those who reported a bug, offered an idea, shared the project, or ran it late at night to keep something safe: this page is for you. You were the reason it was worth opening the door.
 
----
+<br>
 
 <div align="center">
 
-### Continue the story
-
-**[login.bountyy.fi](https://login.bountyy.fi/)**
-
-<sub>Lonkero by Bountyy Oy</sub>
+<a href="https://login.bountyy.fi/"><img src="assets/footer.svg" alt="Continue the story. Sign in to Lonkero at login.bountyy.fi" width="100%"></a>
 
 </div>
