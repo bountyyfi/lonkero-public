@@ -26,7 +26,7 @@ Lonkero maps every subdomain, reads exactly what runs on it, and focuses testing
 | :-- | :-- | :-- | :-- |
 | Find the subdomains that make up your attack surface. | See the exact versions running on each one. | Match them against known-exploited vulnerabilities. | Test what is relevant to your stack. |
 
-### Why teams choose it
+### Why Lonkero
 
 **Less guesswork.** You start from what is actually exposed, not from what you think is there.
 
