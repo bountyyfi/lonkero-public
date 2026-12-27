@@ -76,7 +76,7 @@ Add a domain you have permission to test, and see everything that hangs off it i
 
 **[Get started](https://login.bountyy.fi/)**
 
-<sub>Built by Bountyy, a Finnish offensive-security firm with CVEs in Apple, Microsoft, Mozilla, Google and GitLab.</sub>
+<sub>Built by <a href="https://www.bountyy.fi">Bountyy</a>, a Finnish offensive-security firm with CVEs in Apple, Microsoft, Mozilla, Google and GitLab.</sub>
 
 </div>
 
