@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Lonkero. A story about an open door." width="100%">
+<img src="assets/banner.svg" alt="Lonkero. The next chapter." width="100%">
 
 <br>
 
@@ -12,37 +12,32 @@
 
 ---
 
-*This is the story of a public repository, and why it went quiet.*
+*This is the story of a tool that started in public, and where it went next.*
 
 ## 01 / The open door
 
 It began with a simple belief: defenders deserve good tools.
 
-So we built Lonkero in Rust, and we left the door open. No gate. No login. Anyone could walk in, read the code and run it.
+So we built Lonkero in Rust and published it in the open.
+
+## 02 / The people who walked in
 
 Many of you did. You tested it, questioned it and put it to work protecting things that mattered.
 
-## 02 / Who else walked in
+What began as a repository became something people relied on.
 
-An open door does not ask for your intentions.
+## 03 / The next chapter
 
-Among the defenders came others. Attackers, who turned a defensive tool toward systems they had no right to touch. And those who took the work for their own ends, without permission and without giving anything back.
+Lonkero is now a closed-source, software-as-a-service product.
 
-A scanner does not know who is holding it. **We do have to care.**
-
-## 03 / The decision
-
-There were two easy choices: look away, or shut it all down.
-
-We took neither.
-
-Lonkero moved. It is now a software-as-a-service product, behind a login. The mission is the same. The door now has someone standing at it.
+The mission is the same. The way we deliver it has changed.
 
 | | Before | Now |
 | :-- | :-- | :-- |
-| **Distribution** | Public Rust repository | Lonkero SaaS |
-| **Access** | Open to anyone | Account login |
-| **This repository** | The product | A record, and a thank you |
+| **Source** | Public | Closed |
+| **Distribution** | Rust repository | Lonkero SaaS |
+| **Access** | Clone and run | Account login |
+| **This repository** | The product | A signpost, and a thank you |
 
 ## 04 / The manifesto
 
@@ -50,15 +45,15 @@ Lonkero moved. It is now a software-as-a-service product, behind a login. The mi
 
 **Permission is the line.** Test only what you own or are explicitly authorised to test.
 
-**Openness carries responsibility.** When a tool can cause harm, how it is shared matters.
+**A product should be looked after.** Building Lonkero as a service is how we intend to do that.
 
-**The work continues.** A closed repository is not a closed chapter.
+**The work continues.** A new home is not a new mission.
 
 ## 05 / To those who were here
 
 To everyone who used Lonkero Rust: thank you.
 
-To those who reported a bug, offered an idea, shared the project, or ran it late at night to keep something safe: this page is for you. You were never the reason the door closed. You were the reason it was worth opening.
+To those who reported a bug, offered an idea, shared the project, or ran it late at night to keep something safe: this page is for you. You were the reason it was worth opening the door.
 
 ---
 
