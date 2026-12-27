@@ -57,7 +57,7 @@ Plans start at €79 a month.
 | | Professional | Team (most popular) | Enterprise |
 | :-- | :-- | :-- | :-- |
 | **For** | Security consultants | Security teams | Large organizations |
-| **Billed monthly** | €79 / month | €390 / month | Yearly only |
+| **Billed monthly** | €79 / month | €390 / month | €1,190 / month |
 | **Billed yearly** | €790 / year | €3,900 / year | €11,900 / year |
 | **Scans per month** | 100 | 500 | 3,000 |
 | **Targets** | Up to 100 | Up to 500 | Up to 5,000 |
