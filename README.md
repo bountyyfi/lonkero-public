@@ -12,7 +12,31 @@
 
 ---
 
-*This is the story of a tool that started in public, and where it went next.*
+<div align="center">
+
+## Know your attack surface. Test what matters.
+
+Lonkero maps every subdomain, reads exactly what runs on it, and focuses testing where it counts.
+
+### [Get started at login.bountyy.fi](https://login.bountyy.fi/)
+
+</div>
+
+| Discover | Fingerprint | Prioritise | Scan |
+| :-- | :-- | :-- | :-- |
+| Find the subdomains that make up your attack surface. | See the exact versions running on each one. | Match them against known-exploited vulnerabilities. | Test what is relevant to your stack. |
+
+### Why teams choose it
+
+**Less guesswork.** You start from what is actually exposed, not from what you think is there.
+
+**Better priorities.** Vulnerabilities already exploited in the wild deserve your attention first.
+
+**Built by people who break things for a living.** Bountyy is a Finnish offensive-security firm with CVEs in Apple, Microsoft, Mozilla, Google and GitLab.
+
+---
+
+*The story so far: a tool that started in public, and where it went next.*
 
 ## 01 / The open door
 
