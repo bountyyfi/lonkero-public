@@ -1,26 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="LONKERO. The tentacle moved. It did not let go.">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#05070d"/>
-      <stop offset="1" stop-color="#101a33"/>
-    </linearGradient>
-    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#a855f7"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
-  <g fill="none" stroke="url(#ink)" stroke-linecap="round">
-    <path stroke-width="14" opacity=".55" d="M-20 300 C150 220 220 390 380 310 S620 250 700 320">
-      <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M-20 300 C150 220 220 390 380 310 S620 250 700 320;M-20 310 C150 370 220 240 380 300 S620 350 700 290;M-20 300 C150 220 220 390 380 310 S620 250 700 320"/>
-    </path>
-    <path stroke-width="9" opacity=".4" d="M1220 60 C1080 140 1040 -10 900 60 S760 110 720 50">
-      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M1220 60 C1080 140 1040 -10 900 60 S760 110 720 50;M1220 50 C1080 -10 1040 130 900 70 S760 20 720 80;M1220 60 C1080 140 1040 -10 900 60 S760 110 720 50"/>
-    </path>
-    <path stroke-width="6" opacity=".3" d="M1220 320 C1100 260 1010 370 880 300 S800 260 780 290"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Lonkero. A story about an open door.">
+  <rect width="1200" height="340" fill="#08090b"/>
+  <g stroke="#15181d" stroke-width="1">
+    <path d="M0 68H1200M0 136H1200M0 204H1200M0 272H1200"/>
   </g>
-  <g text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
-    <text x="600" y="185" font-size="112" font-weight="800" letter-spacing="22" fill="url(#ink)">LONKERO</text>
-    <text x="600" y="240" font-size="24" letter-spacing="4" fill="#cbd5e1">THE TENTACLE MOVED. IT DID NOT LET GO.</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="80" y="88" font-size="16" letter-spacing="6" fill="#6b7280">CASE FILE / BOUNTYY</text>
+    <text x="76" y="200" font-size="104" font-weight="800" letter-spacing="18" fill="#f3f4f6">LONKERO</text>
+    <text x="80" y="252" font-size="22" letter-spacing="3" fill="#9ca3af">A story about an open door.</text>
   </g>
+  <rect x="547" y="234" width="12" height="22" fill="#dc2626">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="80" y="284" width="120" height="3" fill="#dc2626"/>
 </svg>

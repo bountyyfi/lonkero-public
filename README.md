@@ -1,86 +1,73 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="LONKERO. The tentacle moved. It did not let go." width="100%">
+<img src="assets/banner.svg" alt="Lonkero. A story about an open door." width="100%">
 
 <br>
 
-[![Use Lonkero](https://img.shields.io/badge/USE_LONKERO-login.bountyy.fi-a855f7?style=for-the-badge)](https://login.bountyy.fi/)
-![Now SaaS](https://img.shields.io/badge/NOW-SaaS-22d3ee?style=for-the-badge)
-![Born in Rust](https://img.shields.io/badge/BORN_IN-RUST-f74c00?style=for-the-badge&logo=rust&logoColor=white)
-![Made in Finland](https://img.shields.io/badge/MADE_IN-FINLAND-003580?style=for-the-badge)
-
-### 🐙 To everyone who ever ran Lonkero: **kiitos. Thank you.**
-
-[The Manifesto](#-the-manifesto) · [What changed](#-what-changed) · [Get Lonkero](#-get-lonkero) · [Thank you](#-thank-you)
+[![Access Lonkero](https://img.shields.io/badge/ACCESS_LONKERO-login.bountyy.fi-dc2626?style=flat-square&labelColor=08090b)](https://login.bountyy.fi/)
+![Delivery](https://img.shields.io/badge/DELIVERY-SaaS-374151?style=flat-square&labelColor=08090b)
+![Origin](https://img.shields.io/badge/ORIGIN-Rust-374151?style=flat-square&labelColor=08090b)
 
 </div>
 
 ---
 
-## 📜 The Manifesto
+*This is the story of a public repository, and why it went quiet.*
 
-> **We believe security tools exist to protect people.**
+## 01 / The open door
 
-We wrote Lonkero in Rust and put it in the open, because we believed defenders deserve sharp tools.
+It began with a simple belief: defenders deserve good tools.
 
-You proved us right. You ran it, tested it, broke it, questioned it and made us better.
+So we built Lonkero in Rust, and we left the door open. No gate. No login. Anyone could walk in, read the code and run it.
 
-But openness reached more than defenders. **Hackers** pointed it where they had no right to. **Poachers** took what was shared and treated it as theirs to take. A tool built to guard the door was being used to try the handle.
+Many of you did. You tested it, questioned it and put it to work protecting things that mattered.
 
-We will not pretend that did not happen. And we will not keep handing it to those who made it necessary to stop.
+## 02 / Who else walked in
 
-So we are closing the open sea, **not abandoning the ship.**
+An open door does not ask for your intentions.
 
-### ⚓ Our vows
+Among the defenders came others. Attackers, who turned a defensive tool toward systems they had no right to touch. And those who took the work for their own ends, without permission and without giving anything back.
 
-|      | We stand for |
-| :--: | :----------- |
-| 🛡️ | **Defence first.** Lonkero is for those who protect. |
-| 🔑 | **Permission is everything.** Scan only what you own or are authorised to test. |
-| 🚫 | **No shelter for abuse.** Power without accountability is not freedom. |
-| 🐙 | **The tentacle keeps reaching.** Lonkero lives on. |
-| 🤝 | **We remember who got us here.** You did. |
+A scanner does not know who is holding it. **We do have to care.**
+
+## 03 / The decision
+
+There were two easy choices: look away, or shut it all down.
+
+We took neither.
+
+Lonkero moved. It is now a software-as-a-service product, behind a login. The mission is the same. The door now has someone standing at it.
+
+| | Before | Now |
+| :-- | :-- | :-- |
+| **Distribution** | Public Rust repository | Lonkero SaaS |
+| **Access** | Open to anyone | Account login |
+| **This repository** | The product | A record, and a thank you |
+
+## 04 / The manifesto
+
+**Security tools exist to protect.** That is the reason to build them.
+
+**Permission is the line.** Test only what you own or are explicitly authorised to test.
+
+**Openness carries responsibility.** When a tool can cause harm, how it is shared matters.
+
+**The work continues.** A closed repository is not a closed chapter.
+
+## 05 / To those who were here
+
+To everyone who used Lonkero Rust: thank you.
+
+To those who reported a bug, offered an idea, shared the project, or ran it late at night to keep something safe: this page is for you. You were never the reason the door closed. You were the reason it was worth opening.
 
 ---
-
-## 🌊 What changed
-
-```text
-   THEN                                NOW
-   ────                                ───
-   Public Rust repository     ──▶      Lonkero SaaS
-   Clone and run              ──▶      Sign in and use
-   Open to anyone             ──▶      Behind a login
-```
-
-**This repository is no longer where Lonkero is distributed.** It stays as a signpost, and as a thank you.
-
----
-
-## 🚀 Get Lonkero
 
 <div align="center">
 
-## **[➜ login.bountyy.fi](https://login.bountyy.fi/)**
+### Continue the story
 
-**Same mission. New home.**
+**[login.bountyy.fi](https://login.bountyy.fi/)**
 
-</div>
-
----
-
-## 💜 Thank you
-
-To every user of Lonkero Rust: to those who filed an issue, sent an idea, shared the project, or quietly ran it at two in the morning to keep something safe.
-
-**This one is for you.** The code moved. The gratitude stays here, in public.
-
-<div align="center">
-
-<br>
-
-**🐙 Hold fast. Stay lawful. Protect something. 🐙**
-
-<sub>Lonkero is Finnish for <i>tentacle</i> · by <a href="https://login.bountyy.fi/">Bountyy Oy</a></sub>
+<sub>Lonkero by Bountyy Oy</sub>
 
 </div>
