@@ -14,25 +14,70 @@
 
 <div align="center">
 
-## Know your attack surface. Test what matters.
+<sub>ATTACK SURFACE MANAGEMENT AND SCANNING</sub>
 
-Lonkero maps every subdomain, reads exactly what runs on it, and focuses testing where it counts.
+## See everything you expose.<br>Fix what matters first.
 
-### [Get started at login.bountyy.fi](https://login.bountyy.fi/)
+Lonkero maps every subdomain, reads exactly what runs on it, matches it against vulnerabilities attackers really use, and tests only what is relevant.
+
+### [Get started](https://login.bountyy.fi/) &nbsp;·&nbsp; [See pricing](https://login.bountyy.fi/#pricing)
+
+Plans start at €79 a month.
 
 </div>
 
-| Discover | Fingerprint | Prioritise | Scan |
+## One scan, three layers
+
+| 1. Discover | 2. Identify | 3. Test |
+| :-- | :-- | :-- |
+| Every subdomain from certificate logs, passive DNS and common names, and which of them are alive. | What runs on each one, with exact versions, matched against vulnerabilities known to be exploited. | Only the checks that are relevant to what was found, with proven findings kept apart from unconfirmed ones. |
+
+## Everything between you and a breach
+
+**Find what you forgot you own.** The staging site from 2021. The test server nobody remembers. Lonkero finds them, checks what is alive and shows you a screenshot of each one.
+
+**Know your stack better than the attacker.** Exact versions of what you run, even when the site tries to hide them.
+
+**Fix what is being exploited first.** Stop triaging a thousand CVEs and start closing the ones that get you breached.
+
+**Cut the noise.** No WordPress checks on a Rails app. Your team stops chasing false alarms.
+
+**Never be surprised again.** Scheduled scans alert you when a new subdomain appears, a new finding lands, or a fixed issue comes back.
+
+**Work the way you already do.** API keys for CI, SARIF and CSV export, tickets into GitHub and Jira, webhooks to Slack.
+
+**Satisfy your auditor.** A printable report mapped to OWASP Top 10, PCI DSS and ISO 27001, plus branded share links for customers.
+
+**Trust it with your domains.** Every scan runs in a locked-down container on a separate, firewalled scan host.
+
+<sub>API access depends on your plan. [All features](https://login.bountyy.fi/#features) · [Supported technologies](https://login.bountyy.fi/#stack)</sub>
+
+## Pricing
+
+| | Professional | Team (most popular) | Enterprise |
 | :-- | :-- | :-- | :-- |
-| Find the subdomains that make up your attack surface. | See the exact versions running on each one. | Match them against known-exploited vulnerabilities. | Test what is relevant to your stack. |
+| **For** | Security consultants | Security teams | Large organizations |
+| **Billed yearly** | €790 | €3,900 | €11,900 |
+| **Scans per month** | 100 | 500 | 3,000 |
+| **Targets** | Up to 100 | Up to 500 | Up to 5,000 |
+| **Simultaneous scans** | 2 | 5 | 10 |
+| **Scan modes** | Fast, intelligent, normal | All, including thorough | All, plus all payload levels |
+| **REST API and keys** | No | Yes | Yes |
+| **Commercial use** | Yes | Yes | Yes |
 
-### Why Lonkero
+<sub>Professional includes passive analysis and AI handoff. Team adds organizations. Enterprise offers custom integrations on request. Current terms at [login.bountyy.fi](https://login.bountyy.fi/#pricing).</sub>
 
-**Less guesswork.** You start from what is actually exposed, not from what you think is there.
+<div align="center">
 
-**Better priorities.** Vulnerabilities already exploited in the wild deserve your attention first.
+### Start with your own domain
 
-**Built by people who break things for a living.** Bountyy is a Finnish offensive-security firm with CVEs in Apple, Microsoft, Mozilla, Google and GitLab.
+Add a domain you have permission to test, and see everything that hangs off it in a few minutes.
+
+**[Get started](https://login.bountyy.fi/)**
+
+<sub>Built by Bountyy, a Finnish offensive-security firm with CVEs in Apple, Microsoft, Mozilla, Google and GitLab.</sub>
+
+</div>
 
 ---
 
